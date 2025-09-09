@@ -1,0 +1,29 @@
+C:\Users\kanye\Desktop\LibrarySystem\bin\Debug\net8.0\LibrarySystem.exe
+C:\Users\kanye\Desktop\LibrarySystem\bin\Debug\net8.0\LibrarySystem.deps.json
+C:\Users\kanye\Desktop\LibrarySystem\bin\Debug\net8.0\LibrarySystem.runtimeconfig.json
+C:\Users\kanye\Desktop\LibrarySystem\bin\Debug\net8.0\LibrarySystem.dll
+C:\Users\kanye\Desktop\LibrarySystem\bin\Debug\net8.0\LibrarySystem.pdb
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.AssemblyInfoInputs.cache
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.AssemblyInfo.cs
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.csproj.CoreCompileInputs.cache
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.sourcelink.json
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.dll
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\refint\LibrarySystem.dll
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.pdb
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\LibrarySystem.genruntimeconfig.cache
+C:\Users\kanye\Desktop\LibrarySystem\obj\Debug\net8.0\ref\LibrarySystem.dll
+E:\c#1\LibrarySystem (2)\LibrarySystem\bin\Debug\net8.0\LibrarySystem.exe
+E:\c#1\LibrarySystem (2)\LibrarySystem\bin\Debug\net8.0\LibrarySystem.deps.json
+E:\c#1\LibrarySystem (2)\LibrarySystem\bin\Debug\net8.0\LibrarySystem.runtimeconfig.json
+E:\c#1\LibrarySystem (2)\LibrarySystem\bin\Debug\net8.0\LibrarySystem.dll
+E:\c#1\LibrarySystem (2)\LibrarySystem\bin\Debug\net8.0\LibrarySystem.pdb
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.AssemblyInfoInputs.cache
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.AssemblyInfo.cs
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.csproj.CoreCompileInputs.cache
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.dll
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\refint\LibrarySystem.dll
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.pdb
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\LibrarySystem.genruntimeconfig.cache
+E:\c#1\LibrarySystem (2)\LibrarySystem\obj\Debug\net8.0\ref\LibrarySystem.dll
